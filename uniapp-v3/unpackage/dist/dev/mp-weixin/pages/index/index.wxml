@@ -1,0 +1,1 @@
+<view class="layout"><view class="box1"></view><view class="box2"></view><navigator url="/pages/demo1/demo1?name=张三&age=18">跳转到demo1</navigator></view>
